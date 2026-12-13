@@ -1,0 +1,21 @@
+{
+  "revision": "71da9dcba338f53889907ac5762a2ebc6c2e55ff",
+  "version": "db03587a75aff3a9c06e72ecf9c82a4d2aa9bcc98098fc37a3ee5fc563257042",
+  "counts": {
+    "train_1": 23195,
+    "train_0": 23195,
+    "train_episodes": 7402,
+    "validation_1": 5400,
+    "validation_0": 5400,
+    "validation_episodes": 1755
+  },
+  "artifacts": {
+    "train": "s3://robolog/1f69adb988872dce4bb265012c1231ef23eefe0e1068e1f97830f7843bc3264d",
+    "validation": "s3://robolog/897f109a9ef89089e33969ec5c0fff9535de2f1702c1fa0e35c98cba0bdff269",
+    "snapshot": "s3://robolog/db03587a75aff3a9c06e72ecf9c82a4d2aa9bcc98098fc37a3ee5fc563257042"
+  },
+  "raw_files": 10,
+  "overlap": 0,
+  "policy": "paired-next-frame-v1",
+  "index": "s3://robolog/c573e6fd94f5ab5dc4e2effc742e977d86e32162c4fda0ce3a4680e5a76ed107"
+}

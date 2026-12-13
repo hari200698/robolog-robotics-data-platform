@@ -1,0 +1,13 @@
+{
+  "episodes": 11257,
+  "frames": 3228251,
+  "quarantined": 3,
+  "gripper_transition": 28617,
+  "joint_jump": 0,
+  "revision": "71da9dcba338f53889907ac5762a2ebc6c2e55ff",
+  "files": 10,
+  "bytes": 1044011197,
+  "spark_master": "local[*]",
+  "processing_seconds": 77.13,
+  "frames_per_second": 41853.1
+}
